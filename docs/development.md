@@ -1,6 +1,6 @@
 # Development validation
 
-TACZ Open Lights targets Minecraft 1.20.1, Forge 47.4.10 or later in 47.x, Java 17, and TaCZ 1.1.8-hotfix or 1.2.0. The integration uses the public Open Lights client API and synchronized beam profiles. Version 1.2.0 requires the Open Lights 2.0.1 library or later in 2.x; neither optional addon is required.
+TACZ Open Lights targets Minecraft 1.20.1, Forge 47.4.10 or later in 47.x, Java 17, and TaCZ 1.1.8-hotfix, 1.2.0, or 1.2.0-hotfix. The integration uses the public Open Lights client API and synchronized beam profiles. Version 1.2.1 requires the Open Lights 2.0.1 library or later in 2.x; neither optional addon is required.
 
 ## Build
 
@@ -10,9 +10,9 @@ From the repository root:
 .\gradlew.bat :test :build
 ```
 
-The integration JAR is `build/libs/taczopenlights-1.20.1-1.2.0.jar`. The pinned `open-lights` subproject supplies the compile dependency. Neither TaCZ nor Open Lights is bundled in the integration.
+The integration JAR is `build/libs/taczopenlights-1.20.1-1.2.1.jar`. The pinned `open-lights` subproject supplies the compile dependency. Neither TaCZ nor Open Lights is bundled in the integration.
 
-The default compile dependency is TaCZ 1.2.0. Use `-Ptacz_version=yOVIzIJR` to compile against TaCZ 1.1.8-hotfix. Both versions must pass packaged client checks before claiming compatibility.
+The default compile dependency is TaCZ 1.2.0-hotfix (`4yAbMXbz`). Use `-Ptacz_version=QGCbNkTy` for TaCZ 1.2.0 or `-Ptacz_version=yOVIzIJR` for TaCZ 1.1.8-hotfix. Run packaged client checks with each supported version before publishing an integration update.
 
 `verifyModJar` checks the expanded integration version, the Open Lights dependency range, the production Mixin refmap, and exclusion of development QA code and refmaps. Main-source compilation is non-incremental so partial compilation cannot omit Mixin mappings.
 
@@ -42,7 +42,7 @@ The focused fixture checks actual TaCZ attachment capture and rendered weapon li
 
 Do not run the parent and standalone Forge Open Lights builds simultaneously: they share build outputs. Use the reobfuscated library JAR for packaged compatibility checks.
 
-See [1.2.0 verification](verification-1.2.0.md) for current local checks, exact artifact hashes, and coverage limits. [1.1.3 verification](verification-1.1.3.md) records historical checks against that version.
+See [1.2.0 verification](verification-1.2.0.md) for checks, exact artifact hashes, and coverage limits of the previous release. [1.1.3 verification](verification-1.1.3.md) records earlier checks against that version.
 
 ## Earlier checks
 

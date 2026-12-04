@@ -43,8 +43,8 @@ repositories {
 
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
-    // Override with -Ptacz_version=yOVIzIJR to check the older 1.1.8 API.
-    implementation fg.deobf("maven.modrinth:timeless-and-classics-zero:${providers.gradleProperty('tacz_version').getOrElse('QGCbNkTy')}")
+    // Overrides can check TaCZ 1.2.0 (QGCbNkTy) and 1.1.8-hotfix (yOVIzIJR).
+    implementation fg.deobf("maven.modrinth:timeless-and-classics-zero:${providers.gradleProperty('tacz_version').getOrElse('4yAbMXbz')}")
     implementation project(':open-lights')
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
     testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'

@@ -8,13 +8,13 @@ Open Lights 2.0 is a rendering library for point, spot, and rectangular area lig
 
 Use Minecraft 1.20.1, Java 17, and Forge 47.4.10 or newer in the 47.x series.
 
-Download the integration from the [1.2.0 release](https://github.com/CappleApple/tacz-open-lights/releases/tag/v1.2.0) and the library from [Open Lights 2.0.1](https://github.com/CappleApple/open-lights/releases/tag/v2.0.1). Install:
+Download the integration from the [1.2.1 release](https://github.com/CappleApple/tacz-open-lights/releases/tag/v1.2.1) and the library from [Open Lights 2.0.1](https://github.com/CappleApple/open-lights/releases/tag/v2.0.1). Install:
 
-1. [TaCZ 1.2.0 or 1.1.8-hotfix](https://modrinth.com/mod/timeless-and-classics-zero).
+1. [TaCZ 1.2.0-hotfix, 1.2.0, or 1.1.8-hotfix](https://modrinth.com/mod/timeless-and-classics-zero).
 2. `openlights-1.20.1-2.0.1.jar`.
-3. `taczopenlights-1.20.1-1.2.0.jar`.
+3. `taczopenlights-1.20.1-1.2.1.jar`.
 
-Version 1.2.0 adds TaCZ 1.2 support and requires Open Lights 2.0.1 or later in 2.x for the surface-color fix. Replace both older JARs when updating. TaCZ 1.1.8-hotfix remains supported.
+Version 1.2.1 targets the November 15 TaCZ 1.2.0 hotfix. TaCZ 1.2.0 and 1.1.8-hotfix remain supported. Requires Open Lights 2.0.1 or later in 2.x.
 
 TaCZ weapon lights need only the Open Lights library; they do not require either optional addon. The handheld flashlight addon requires both client and server installation. Install the GI addon on both sides when using its placed lights. Install the TaCZ addon on the server too to synchronize weapon-light toggles. Without the addon server relay, your toggle works locally and other players' recognized weapon lights default to enabled.
 
@@ -75,7 +75,7 @@ Open Lights is pinned as the `open-lights` Git submodule. Clone with `git clone 
 
 Outputs:
 
-- `build/libs/taczopenlights-1.20.1-1.2.0.jar`
+- `build/libs/taczopenlights-1.20.1-1.2.1.jar`
 - `open-lights/build/libs/openlights-1.20.1-2.0.1.jar` (library; the subproject also builds the separate optional addons)
 
 Development dependencies are downloaded by Gradle and are not bundled in either mod. The addon retains the requested Java package `com.cappleapple.taczflashierflashlights`; Open Lights uses `com.cappleapple.openlights`.

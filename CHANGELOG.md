@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 - 2026-12-04
+
+### Changed
+
+- Updated for TaCZ 1.2.0-hotfix on Minecraft 1.20.1.
+
 ## 1.2.0 - 2026-11-06
 
 ### Added
